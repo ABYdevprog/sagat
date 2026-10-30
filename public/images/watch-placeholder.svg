@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none">
+  <rect width="200" height="200" fill="#0A0B0D" rx="16"/>
+  <!-- Watch Strap Top -->
+  <path d="M75 10 L125 10 L120 50 L80 50 Z" fill="#1A1D20" stroke="#C59A27" stroke-width="1.5" stroke-opacity="0.3"/>
+  <!-- Watch Strap Bottom -->
+  <path d="M80 150 L120 150 L125 190 L75 190 Z" fill="#1A1D20" stroke="#C59A27" stroke-width="1.5" stroke-opacity="0.3"/>
+  <!-- Watch Case Outer -->
+  <circle cx="100" cy="100" r="54" fill="#111315" stroke="#C59A27" stroke-width="3"/>
+  <!-- Bezel -->
+  <circle cx="100" cy="100" r="48" fill="#1A1D20" stroke="#D4AD43" stroke-width="1.5" stroke-opacity="0.5"/>
+  <!-- Dial -->
+  <circle cx="100" cy="100" r="42" fill="#0A0B0D" stroke="#C59A27" stroke-width="1" stroke-opacity="0.4"/>
+  <!-- Crown -->
+  <rect x="154" y="94" width="7" height="12" rx="2" fill="#C59A27"/>
+  <!-- Hour Markers -->
+  <line x1="100" y1="62" x2="100" y2="68" stroke="#D4AD43" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="100" y1="132" x2="100" y2="138" stroke="#D4AD43" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="62" y1="100" x2="68" y2="100" stroke="#D4AD43" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="132" y1="100" x2="138" y2="100" stroke="#D4AD43" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Hands -->
+  <line x1="100" y1="100" x2="100" y2="76" stroke="#D4AD43" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="100" y1="100" x2="122" y2="100" stroke="#C59A27" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="3.5" fill="#C59A27"/>
+  <!-- Text -->
+  <text x="100" y="88" text-anchor="middle" fill="#C59A27" font-family="serif" font-size="7" font-weight="bold" letter-spacing="1">SAGAT</text>
+  <text x="100" y="118" text-anchor="middle" fill="#7E5916" font-family="sans-serif" font-size="5" letter-spacing="0.5">TMT</text>
+</svg>

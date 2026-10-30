@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build & Coverage Outputs
+dist/
+coverage/
+
+# Environment Secrets (never commit real .env files)
+.env
+.env.*
+!.env.example
+
+# SQLite Database & Uploaded Watch Photos
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/uploads/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
